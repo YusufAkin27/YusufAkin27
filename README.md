@@ -1,24 +1,45 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun fact
+<div align="center">
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Yusuf Akın, backend ve mobil geliştirici" width="832"></picture>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/yusufakin1) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ysufakin23@gmail.com) 
+<a href="https://yusufakin.com.tr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-site-dark.svg"><img src="assets/link-site-light.svg" alt="Portfolyo: yusufakin.com.tr" width="146"></picture></a><!--
+--><a href="https://www.linkedin.com/in/yusufakin1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" alt="LinkedIn" width="138"></picture></a><!--
+--><a href="mailto:ysufakin23@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" alt="E-posta: ysufakin23@gmail.com" width="135"></picture></a>
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=YusufAkin27&theme=onedark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=YusufAkin27&theme=onedark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=YusufAkin27&theme=onedark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+</div>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=YusufAkin27&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+Merhaba, ben Yusuf. Java ve Spring Boot ile backend sistemleri, Kotlin ve Flutter ile mobil uygulamalar geliştiriyorum. Bingöl Üniversitesi Bilgisayar Mühendisliği mezunuyum. En çok ilgimi çeken konular ölçeklenebilir sistemler ve yazılım mimarisi.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=YusufAkin27&limit=5&theme=dark&combine_all_yearly_contributions=true)
+Projelerimi uçtan uca kuruyorum. Örneğin [Dear Future](https://dearfuture.com.tr)'ın API'sini, web arayüzünü, yönetim panelini ve mobil uygulamasını tek projede geliştirdim.
 
----
-[![](https://visitcount.itsvg.in/api?id=YusufAkin27&icon=0&color=0)](https://visitcount.itsvg.in)
+## Projeler
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<div align="center">
+
+<a href="https://github.com/YusufAkin27/CampusConnect"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-campusconnect-dark.svg"><img src="assets/project-campusconnect-light.svg" alt="CampusConnect: mikroservis tabanlı kampüs sosyal ağı" width="416"></picture></a><!--
+--><a href="https://github.com/YusufAkin27/DearFuture"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-dearfuture-dark.svg"><img src="assets/project-dearfuture-light.svg" alt="Dear Future: geleceğe mektup platformu" width="416"></picture></a><!--
+--><a href="https://github.com/YusufAkin27/bincard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-bincard-dark.svg"><img src="assets/project-bincard-light.svg" alt="BinCard: şehir içi ulaşım için dijital kart sistemi" width="416"></picture></a><!--
+--><a href="https://github.com/YusufAkin27/SnapMind"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-snapmind-dark.svg"><img src="assets/project-snapmind-light.svg" alt="SnapMind: ekran görüntülerini cihazda okuyan Android uygulaması" width="416"></picture></a><!--
+--><a href="https://github.com/YusufAkin27/altyazi-kocu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-altyazi-kocu-dark.svg"><img src="assets/project-altyazi-kocu-light.svg" alt="Altyazı Koçu: dizi izlerken dil öğreten Chrome eklentisi" width="416"></picture></a><!--
+--><a href="https://github.com/YusufAkin27/ratelimiter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-ratelimiter-dark.svg"><img src="assets/project-ratelimiter-light.svg" alt="Rate Limiter: Redis tabanlı istek sınırlayıcı" width="416"></picture></a>
+
+</div>
+
+## Kullandığım teknolojiler
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-backend-dark.svg"><img src="assets/stack-backend-light.svg" alt="Backend: Java, Spring Boot, Node.js, TypeScript" width="416"></picture><!--
+--><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-data-dark.svg"><img src="assets/stack-data-light.svg" alt="Veri: PostgreSQL, Redis, Hibernate, Prisma" width="416"></picture><!--
+--><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-mobile-dark.svg"><img src="assets/stack-mobile-light.svg" alt="Mobil: Kotlin, Android, Jetpack Compose, Flutter" width="416"></picture><!--
+--><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-web-dark.svg"><img src="assets/stack-web-light.svg" alt="Web ve araçlar: React, Vite, Docker, Git" width="416"></picture>
+
+</div>
+
+## Katkılarım
+
+<div align="center">
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YusufAkin27/YusufAkin27/output/snake-dark.svg"><img src="https://raw.githubusercontent.com/YusufAkin27/YusufAkin27/output/snake-light.svg" alt="Katkı takvimimde gezen yılan animasyonu"></picture>
+
+</div>

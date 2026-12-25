@@ -1,0 +1,40 @@
+name: Katkı yılanı
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Katkı takviminden SVG üret
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#0e1614&color_dots=#e6edeb,#a5e3d2,#5cc9ac,#1fa585,#007d61
+            dist/snake-dark.svg?color_snake=#e8e8ed&color_dots=#1b1b26,#0b4a3d,#0a7a63,#06b08a,#00e5b0
+
+      - name: output dalına gönder
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          git init -q -b output
+          git add snake-light.svg snake-dark.svg
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -qm "Katkı yılanını güncelle"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
